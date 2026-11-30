@@ -22,6 +22,16 @@
 - Soliman Claude Architect - Python/Rust TUI enhancement for Claude Code
 - Smart Password Strength & Security Analyzer
 
+## Open source contributions
+Small documentation fixes I have submitted to other projects. All are open and waiting for maintainer review, none merged yet.
+- [laravel/docs #11501](https://github.com/laravel/docs/pull/11501) - document the `Str::trans` method (submitted, under review)
+- [laravel/docs #11502](https://github.com/laravel/docs/pull/11502) - fix a broken authentication token link in valet.md (submitted, under review)
+- [filamentphp/filament #21201](https://github.com/filamentphp/filament/pull/21201) - add missing Arabic translations (submitted, under review)
+- [guzzle/guzzle #4094](https://github.com/guzzle/guzzle/pull/4094) - remove a dead Slack link from the README (submitted, under review)
+- [PHP-CS-Fixer/PHP-CS-Fixer #9968](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9968) - fix a dead PHPUnit docs link in CONTRIBUTING.md (submitted, under review)
+- [PHPOffice/PhpSpreadsheet #5152](https://github.com/PHPOffice/PhpSpreadsheet/pull/5152) - fix a typo in recipes.md (submitted, under review)
+- [fruitcake/laravel-debugbar #2106](https://github.com/fruitcake/laravel-debugbar/pull/2106) - fix a dead Twig docs link in the usage docs (submitted, under review)
+
 ## Contact
 - LinkedIn: [mohamed-soliman-laravel](https://www.linkedin.com/in/mohamed-soliman-laravel)
 - Email: solimanmohamed653@gmail.com
