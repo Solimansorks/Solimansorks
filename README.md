@@ -12,7 +12,7 @@
 
 ## Live projects
 - [Saleszawy](https://saleszawy.com) - multi-tenant sales/marketing/CRM SaaS serving 55+ companies
-- [Aqar Online](https://aqaratonline.net) - Egyptian real-estate marketplace; full backend + AI pipeline that scrapes and publishes listings automatically
+- [Aqar Online](https://aqaratonline.net) - Egyptian real-estate marketplace; full backend + an automated ingestion pipeline that collects, cleans and publishes listings
 - [Shgarde](https://shgarde.com) - online store for the Kuwait market; Laravel backend
 - [Jomlah](https://jomlah.com) - multi-vendor wholesale/retail e-commerce SaaS
 - [Mashi](https://mashimarketing.com) - Arabic/English real-estate and furnished rentals (Laravel + Inertia + Vue)
