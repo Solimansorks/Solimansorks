@@ -1,16 +1,17 @@
-# Mohamed Soliman
-**Senior Laravel Developer & Team Lead** - Mansoura, Egypt
+# Hi, I'm Mohamed Soliman
 
-9+ years building production web platforms, 90+ live projects. Team Lead at Serv5, leading the backend team on multi-tenant Laravel SaaS products.
+**Senior Laravel Developer & Team Lead** | El Mahalla El Kubra, Egypt
 
-## What I build
-- Multi-tenant SaaS platforms (isolated tenant databases, domain routing, subscriptions)
-- REST APIs, queues and background processing (Redis, Horizon), real-time apps (WebSockets)
-- Payment, WhatsApp and AI integrations
+9+ years building production Laravel platforms. I lead the backend team at Serv5 and run my own SaaS products.
+
+## What I do best
+- Multi-tenant SaaS: database per tenant, domain routing, subscriptions, migrations across 55+ tenant databases
+- Queues and real-time: Redis, Horizon, WebSockets, rate-limited API workers
+- Integrations: payments, WhatsApp, AI pipelines
 - Stack: Laravel, PHP, MySQL, Redis, Vue.js, React, Docker, PHPUnit
 
-## Featured live projects
-- [Saleszawy](https://saleszawy.com) - multi-tenant sales/marketing/CRM SaaS serving 45+ companies, built solo end-to-end
+## Live projects
+- [Saleszawy](https://saleszawy.com) - multi-tenant sales/marketing/CRM SaaS serving 55+ companies
 - [Aqar Online](https://aqaratonline.net) - Egyptian real-estate marketplace; full backend + AI pipeline that scrapes and publishes listings automatically
 - [Shgarde](https://shgarde.com) - online store for the Kuwait market; Laravel backend
 - [Jomlah](https://jomlah.com) - multi-vendor wholesale/retail e-commerce SaaS
@@ -18,27 +19,14 @@
 - [BomaHub](https://bomahub.org) - medical education platform; full auth system and core modules
 
 ## Open source
-- Sonivo - production-grade cloud call-center SaaS (Laravel 11 + Vue 3, multi-tenant)
-- Soliman Claude Architect - Python/Rust TUI enhancement for Claude Code
-- Smart Password Strength & Security Analyzer
+- Merged: [PHP-CS-Fixer #9968](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9968), [Filament #21201](https://github.com/filamentphp/filament/pull/21201), [spatie/laravel-honeypot #168](https://github.com/spatie/laravel-honeypot/pull/168), [spatie/laravel-tags #563](https://github.com/spatie/laravel-tags/pull/563)
+- Under review: [laravel/docs #11501](https://github.com/laravel/docs/pull/11501), [#11502](https://github.com/laravel/docs/pull/11502), [guzzle #4094](https://github.com/guzzle/guzzle/pull/4094), [PhpSpreadsheet #5152](https://github.com/PHPOffice/PhpSpreadsheet/pull/5152), [laravel-debugbar #2106](https://github.com/fruitcake/laravel-debugbar/pull/2106)
+- Starter project: [Sonivo](https://github.com/Solimansorks/sonivo-ai-call-center-saas) - multi-tenant AI call center starter (Laravel 11 + Vue 3), work in progress
 
-## Open source contributions
-Pull requests I have submitted to other projects. Status as shown on GitHub.
-
-**Merged**
-- [PHP-CS-Fixer/PHP-CS-Fixer #9968](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9968) - Merged. Fixed a dead PHPUnit docs link in CONTRIBUTING.md
-- [filamentphp/filament #21201](https://github.com/filamentphp/filament/pull/21201) - Merged. Contribution to Filament 4.x (Arabic language files)
-- [spatie/laravel-honeypot #168](https://github.com/spatie/laravel-honeypot/pull/168) - Merged. Fixed a dead link in the README
-- [spatie/laravel-tags #563](https://github.com/spatie/laravel-tags/pull/563) - Merged. Fixed dead docs links in the README
-
-**Under review**
-- [laravel/docs #11501](https://github.com/laravel/docs/pull/11501) - document the `Str::trans` method
-- [laravel/docs #11502](https://github.com/laravel/docs/pull/11502) - fix a broken authentication token link in valet.md
-- [guzzle/guzzle #4094](https://github.com/guzzle/guzzle/pull/4094) - remove a dead Slack link from the README
-- [PHPOffice/PhpSpreadsheet #5152](https://github.com/PHPOffice/PhpSpreadsheet/pull/5152) - fix a typo in recipes.md
-- [fruitcake/laravel-debugbar #2106](https://github.com/fruitcake/laravel-debugbar/pull/2106) - fix a dead Twig docs link in the usage docs
+## Writing
+- dev.to: [Building a multi-tenant SaaS in Laravel](https://dev.to/mohamed_soliman_76f3a0713) and Running migrations across 55+ tenant databases
 
 ## Contact
 - LinkedIn: [mohamed-soliman-laravel](https://www.linkedin.com/in/mohamed-soliman-laravel)
 - Email: solimanmohamed653@gmail.com
-- Open to freelance and remote backend roles
+- Open to remote backend roles and freelance
