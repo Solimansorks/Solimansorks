@@ -19,12 +19,11 @@
 - [BomaHub](https://bomahub.org) - medical education platform; full auth system and core modules
 
 ## Open source
-- Merged: [PHP-CS-Fixer #9968](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9968), [Filament #21201](https://github.com/filamentphp/filament/pull/21201), [spatie/laravel-honeypot #168](https://github.com/spatie/laravel-honeypot/pull/168), [spatie/laravel-tags #563](https://github.com/spatie/laravel-tags/pull/563)
-- Under review: [laravel/docs #11501](https://github.com/laravel/docs/pull/11501), [#11502](https://github.com/laravel/docs/pull/11502), [guzzle #4094](https://github.com/guzzle/guzzle/pull/4094), [PhpSpreadsheet #5152](https://github.com/PHPOffice/PhpSpreadsheet/pull/5152), [laravel-debugbar #2106](https://github.com/fruitcake/laravel-debugbar/pull/2106)
+- Merged (8 PRs): [PhpSpreadsheet #5259](https://github.com/PHPOffice/PhpSpreadsheet/pull/5259) - code fix with tests, `IF()` / `IFS()` return 0 for empty cell branches; [laravel/docs #11502](https://github.com/laravel/docs/pull/11502); [PHP-CS-Fixer #9968](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9968); [Filament #21201](https://github.com/filamentphp/filament/pull/21201) - Arabic translations; [PhpSpreadsheet #5152](https://github.com/PHPOffice/PhpSpreadsheet/pull/5152); [spatie/laravel-honeypot #168](https://github.com/spatie/laravel-honeypot/pull/168); [spatie/laravel-tags #563](https://github.com/spatie/laravel-tags/pull/563); [laravel-debugbar #2106](https://github.com/fruitcake/laravel-debugbar/pull/2106)
 - Starter project: [Sonivo](https://github.com/Solimansorks/sonivo-ai-call-center-saas) - multi-tenant AI call center starter (Laravel 11 + Vue 3), work in progress
 
 ## Writing
-- dev.to: [Building a multi-tenant SaaS in Laravel](https://dev.to/mohamed_soliman_76f3a0713) and Running migrations across 55+ tenant databases
+- dev.to: [Building a multi-tenant SaaS in Laravel](https://dev.to/solimansorks) and Running migrations across 55+ tenant databases
 
 ## Contact
 - Portfolio: [solimansorks.github.io](https://solimansorks.github.io)
